@@ -1,4 +1,4 @@
-# ITQ could have your dream job!
+# 🚀 ITQ could have your dream job!
 
 At ITQ, we design and implement cloud-native platforms for organizations that are serious about engineering.
 
@@ -20,15 +20,15 @@ We step into these environments and turn them into scalable, opinionated, automa
 
 ## What you’ll do
 
-### Design
+### 💡 Design
 
 Assess platform maturity and design scalable, Kubernetes-based environments that fit the organization,  technically and operationally.
 
-### Build
+### 🛠️ Build
 
 Implement opinionated platforms using IaC, GitOps and CI/CD. Standardized. Automated. Production-ready.
 
-### Enable
+### ⏩ Enable
 
 Turn the platform into a product. Create golden paths, reduce friction, and drive real adoption across teams.
 
@@ -39,12 +39,10 @@ Turn the platform into a product. Create golden paths, reduce friction, and driv
 - You share knowledge, mentor others, and fuel your passion for building great platforms.
 - You join a team where individuality matters. 
 
- 
-
-## How to apply
+## 📨 How to apply
 
 Ready to tackle real Cloud Native challenges in an organization where your ideas matter and your impact is real? Come meet us in person! From 23 onwards we’ll be at KubeCon, and on 23 March as of 17:00 we’re hosting our own event at Strand Zuid, right next to the KubeCon event location (RAI).
 
 Stop by, grab a drink, and chat with us about building next-level cloud-native platforms.
 
-If you want to apply directly, have a look at our [open positions]([https://joinitq.eu/o/devopsengineer](https://joinitq.eu/open-vacancies-page)
+If you want to apply directly, have a look at our [open positions](https://joinitq.eu/open-vacancies-page)
